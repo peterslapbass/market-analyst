@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:55:02Z",
+  "updated_at": "2026-12-22T23:59:20Z",
   "assets": [
     {
       "id": "GSPC",
@@ -7,11 +7,11 @@
       "name": "S&P 500",
       "category": "indices",
       "currency": "USD",
-      "close": 7349.1602,
-      "change": 47.8301,
-      "change_pct": 0.6551,
-      "date": "2026-12-21",
-      "volume": 2973489000
+      "close": 7318.0698,
+      "change": -31.0904,
+      "change_pct": -0.423,
+      "date": "2026-12-22",
+      "volume": 2678926000
     },
     {
       "id": "IXIC",
@@ -19,11 +19,11 @@
       "name": "NASDAQ",
       "category": "indices",
       "currency": "USD",
-      "close": 25017.2832,
-      "change": 129.1035,
-      "change_pct": 0.5187,
-      "date": "2026-12-21",
-      "volume": 7944042000
+      "close": 24745.9805,
+      "change": -271.2988,
+      "change_pct": -1.0844,
+      "date": "2026-12-22",
+      "volume": 7031039000
     },
     {
       "id": "DJI",
@@ -31,11 +31,11 @@
       "name": "Dow Jones",
       "category": "indices",
       "currency": "USD",
-      "close": 49799.8281,
-      "change": 225.1992,
-      "change_pct": 0.4543,
-      "date": "2026-12-21",
-      "volume": 579098283
+      "close": 49781.2305,
+      "change": -18.5976,
+      "change_pct": -0.0373,
+      "date": "2026-12-22",
+      "volume": 493496960
     },
     {
       "id": "IPSA",
@@ -54,10 +54,10 @@
       "name": "Bovespa",
       "category": "indices",
       "currency": "BRL",
-      "close": 167388.4062,
-      "change": 2327.4062,
-      "change_pct": 1.41,
-      "date": "2026-12-21",
+      "close": 165944.875,
+      "change": -1443.125,
+      "change_pct": -0.8621,
+      "date": "2026-12-22",
       "volume": 0
     },
     {
@@ -66,11 +66,11 @@
       "name": "Apple",
       "category": "stocks",
       "currency": "USD",
-      "close": 337.76,
-      "change": 9.03,
-      "change_pct": 2.7469,
-      "date": "2026-12-18",
-      "volume": 146100300
+      "close": 341.54,
+      "change": -0.47,
+      "change_pct": -0.1374,
+      "date": "2026-12-22",
+      "volume": 32482204
     },
     {
       "id": "MSFT",
@@ -78,11 +78,11 @@
       "name": "Microsoft",
       "category": "stocks",
       "currency": "USD",
-      "close": 452.15,
-      "change": 12.95,
-      "change_pct": 2.9485,
-      "date": "2026-12-18",
-      "volume": 62650500
+      "close": 458.91,
+      "change": 0.15,
+      "change_pct": 0.0327,
+      "date": "2026-12-22",
+      "volume": 18166443
     },
     {
       "id": "NVDA",
@@ -90,11 +90,11 @@
       "name": "NVIDIA",
       "category": "stocks",
       "currency": "USD",
-      "close": 141.22,
-      "change": 3.45,
-      "change_pct": 2.5042,
-      "date": "2026-12-18",
-      "volume": 377201600
+      "close": 134.93,
+      "change": -6.51,
+      "change_pct": -4.6027,
+      "date": "2026-12-22",
+      "volume": 203071043
     },
     {
       "id": "GOOGL",
@@ -102,11 +102,11 @@
       "name": "Alphabet",
       "category": "stocks",
       "currency": "USD",
-      "close": 282.49,
-      "change": 2.57,
-      "change_pct": 0.9181,
-      "date": "2026-12-18",
-      "volume": 59295200
+      "close": 289.92,
+      "change": -0.24,
+      "change_pct": -0.0827,
+      "date": "2026-12-22",
+      "volume": 21951654
     },
     {
       "id": "AMZN",
@@ -114,11 +114,11 @@
       "name": "Amazon",
       "category": "stocks",
       "currency": "USD",
-      "close": 264.38,
-      "change": 4.95,
-      "change_pct": 1.908,
-      "date": "2026-12-18",
-      "volume": 89609600
+      "close": 272.83,
+      "change": 3.21,
+      "change_pct": 1.1906,
+      "date": "2026-12-22",
+      "volume": 39931937
     },
     {
       "id": "BTC",
@@ -126,11 +126,11 @@
       "name": "Bitcoin",
       "category": "crypto",
       "currency": "USD",
-      "close": 45011.5703,
-      "change": -1394.7578,
-      "change_pct": -3.0055,
+      "close": 48023.5508,
+      "change": 3039.2305,
+      "change_pct": 6.7562,
       "date": "2026-12-22",
-      "volume": 21060532224
+      "volume": 30619312128
     },
     {
       "id": "ETH",
@@ -138,11 +138,11 @@
       "name": "Ethereum",
       "category": "crypto",
       "currency": "USD",
-      "close": 1487.26,
-      "change": -52.8975,
-      "change_pct": -3.4346,
+      "close": 1545.78,
+      "change": 60.106,
+      "change_pct": 4.0457,
       "date": "2026-12-22",
-      "volume": 8181131776
+      "volume": 11463396352
     },
     {
       "id": "SOL",
@@ -150,11 +150,11 @@
       "name": "Solana",
       "category": "crypto",
       "currency": "USD",
-      "close": 57.65,
-      "change": -1.7929,
-      "change_pct": -3.0162,
+      "close": 60.35,
+      "change": 2.3433,
+      "change_pct": 4.0397,
       "date": "2026-12-22",
-      "volume": 1851620608
+      "volume": 2930931456
     },
     {
       "id": "GCF",
@@ -162,11 +162,11 @@
       "name": "Oro",
       "category": "commodities",
       "currency": "USD",
-      "close": 3632.7,
-      "change": -45.1999,
-      "change_pct": -1.229,
-      "date": "2026-12-21",
-      "volume": 9436
+      "close": 3616.8,
+      "change": -19.0999,
+      "change_pct": -0.5253,
+      "date": "2026-12-22",
+      "volume": 1380
     },
     {
       "id": "CLF",
@@ -174,11 +174,11 @@
       "name": "Petróleo WTI",
       "category": "commodities",
       "currency": "USD",
-      "close": 81.34,
-      "change": 0.09,
-      "change_pct": 0.1108,
-      "date": "2026-12-21",
-      "volume": 3741
+      "close": 84.32,
+      "change": 2.38,
+      "change_pct": 2.9046,
+      "date": "2026-12-22",
+      "volume": 1009
     },
     {
       "id": "SIF",
@@ -186,11 +186,11 @@
       "name": "Plata",
       "category": "commodities",
       "currency": "USD",
-      "close": 42.34,
-      "change": -0.406,
-      "change_pct": -0.9498,
-      "date": "2026-12-21",
-      "volume": 3334
+      "close": 41.745,
+      "change": -0.18,
+      "change_pct": -0.4293,
+      "date": "2026-12-22",
+      "volume": 563
     },
     {
       "id": "COP",
@@ -198,11 +198,11 @@
       "name": "Cobre",
       "category": "commodities",
       "currency": "USD",
-      "close": 5.5035,
-      "change": 0.1205,
-      "change_pct": 2.2385,
-      "date": "2026-12-21",
-      "volume": 1183
+      "close": 5.487,
+      "change": 0.071,
+      "change_pct": 1.3109,
+      "date": "2026-12-22",
+      "volume": 276
     },
     {
       "id": "CLPX",
@@ -210,10 +210,10 @@
       "name": "USD/CLP",
       "category": "forex",
       "currency": "CLP",
-      "close": 987.6071,
-      "change": -24.8929,
-      "change_pct": -2.4586,
-      "date": "2026-12-21",
+      "close": 1016.6,
+      "change": 28.9929,
+      "change_pct": 2.9357,
+      "date": "2026-12-22",
       "volume": 0
     },
     {
@@ -222,9 +222,9 @@
       "name": "EUR/USD",
       "category": "forex",
       "currency": "USD",
-      "close": 1.0692,
-      "change": 0.0011,
-      "change_pct": 0.103,
+      "close": 1.0705,
+      "change": 0.0024,
+      "change_pct": 0.2247,
       "date": "2026-12-22",
       "volume": 0
     },
@@ -234,10 +234,10 @@
       "name": "USD/BRL",
       "category": "forex",
       "currency": "BRL",
-      "close": 5.6761,
-      "change": 0.0123,
-      "change_pct": 0.2172,
-      "date": "2026-12-21",
+      "close": 5.6594,
+      "change": -0.0167,
+      "change_pct": -0.2942,
+      "date": "2026-12-22",
       "volume": 0
     }
   ]
