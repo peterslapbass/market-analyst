@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:59:09Z",
+  "updated_at": "2027-01-02T00:57:25Z",
   "assets": [
     {
       "id": "GSPC",
@@ -11,7 +11,7 @@
       "change": -65.83,
       "change_pct": -0.8979,
       "date": "2026-12-31",
-      "volume": 2139651000
+      "volume": 4319710000
     },
     {
       "id": "IXIC",
@@ -19,11 +19,11 @@
       "name": "NASDAQ",
       "category": "indices",
       "currency": "USD",
-      "close": 24493.168,
-      "change": -236.6523,
-      "change_pct": -0.957,
+      "close": 24493.1699,
+      "change": -236.6504,
+      "change_pct": -0.9569,
       "date": "2026-12-31",
-      "volume": 5893253000
+      "volume": 6931840000
     },
     {
       "id": "DJI",
@@ -35,7 +35,7 @@
       "change": -441.7305,
       "change_pct": -0.8841,
       "date": "2026-12-31",
-      "volume": 373683592
+      "volume": 373680000
     },
     {
       "id": "IPSA",
@@ -70,7 +70,7 @@
       "change": -2.65,
       "change_pct": -0.7795,
       "date": "2026-12-31",
-      "volume": 26226685
+      "volume": 26279100
     },
     {
       "id": "MSFT",
@@ -82,7 +82,7 @@
       "change": -4.86,
       "change_pct": -1.0516,
       "date": "2026-12-31",
-      "volume": 14545148
+      "volume": 14573500
     },
     {
       "id": "NVDA",
@@ -94,7 +94,7 @@
       "change": -1.82,
       "change_pct": -1.3317,
       "date": "2026-12-31",
-      "volume": 139787428
+      "volume": 140789800
     },
     {
       "id": "GOOGL",
@@ -106,7 +106,7 @@
       "change": -0.8,
       "change_pct": -0.2836,
       "date": "2026-12-31",
-      "volume": 20620335
+      "volume": 20826300
     },
     {
       "id": "AMZN",
@@ -118,7 +118,7 @@
       "change": -1.82,
       "change_pct": -0.6695,
       "date": "2026-12-31",
-      "volume": 24728419
+      "volume": 24761700
     },
     {
       "id": "BTC",
@@ -126,11 +126,11 @@
       "name": "Bitcoin",
       "category": "crypto",
       "currency": "USD",
-      "close": 49161.6289,
-      "change": -776.5742,
-      "change_pct": -1.5551,
-      "date": "2027-01-01",
-      "volume": 26633998336
+      "close": 46747.0508,
+      "change": -2576.1367,
+      "change_pct": -5.223,
+      "date": "2027-01-02",
+      "volume": 18212921344
     },
     {
       "id": "ETH",
@@ -138,11 +138,11 @@
       "name": "Ethereum",
       "category": "crypto",
       "currency": "USD",
-      "close": 1591.4399,
-      "change": -3.117,
-      "change_pct": -0.1955,
-      "date": "2027-01-01",
-      "volume": 9049214976
+      "close": 1532.03,
+      "change": -65.5794,
+      "change_pct": -4.1048,
+      "date": "2027-01-02",
+      "volume": 6782508544
     },
     {
       "id": "SOL",
@@ -150,11 +150,11 @@
       "name": "Solana",
       "category": "crypto",
       "currency": "USD",
-      "close": 59.82,
-      "change": -0.5458,
-      "change_pct": -0.9042,
-      "date": "2027-01-01",
-      "volume": 2683767040
+      "close": 57.38,
+      "change": -2.3815,
+      "change_pct": -3.985,
+      "date": "2027-01-02",
+      "volume": 1627882368
     },
     {
       "id": "GCF",
@@ -162,11 +162,11 @@
       "name": "Oro",
       "category": "commodities",
       "currency": "USD",
-      "close": 3588.8999,
-      "change": 55.2998,
-      "change_pct": 1.565,
+      "close": 3596.7,
+      "change": 63.0999,
+      "change_pct": 1.7857,
       "date": "2026-12-31",
-      "volume": 0
+      "volume": 105471
     },
     {
       "id": "CLF",
@@ -174,11 +174,11 @@
       "name": "Petróleo WTI",
       "category": "commodities",
       "currency": "USD",
-      "close": 80.64,
-      "change": 4.28,
-      "change_pct": 5.605,
+      "close": 80.87,
+      "change": 4.51,
+      "change_pct": 5.9062,
       "date": "2026-12-31",
-      "volume": 0
+      "volume": 175447
     },
     {
       "id": "SIF",
@@ -186,11 +186,11 @@
       "name": "Plata",
       "category": "commodities",
       "currency": "USD",
-      "close": 42.54,
-      "change": 2.266,
-      "change_pct": 5.6265,
+      "close": 42.442,
+      "change": 2.168,
+      "change_pct": 5.3831,
       "date": "2026-12-31",
-      "volume": 0
+      "volume": 412
     },
     {
       "id": "COP",
@@ -198,11 +198,11 @@
       "name": "Cobre",
       "category": "commodities",
       "currency": "USD",
-      "close": 6.026,
-      "change": 0.5935,
-      "change_pct": 10.925,
+      "close": 5.9815,
+      "change": 0.549,
+      "change_pct": 10.1058,
       "date": "2026-12-31",
-      "volume": 0
+      "volume": 3995
     },
     {
       "id": "CLPX",
